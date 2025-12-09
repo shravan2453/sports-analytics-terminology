@@ -1,0 +1,26 @@
+# Data Science
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+matplotlib
+
+# LangChain with OpenAI (TESTED WORKING VERSIONS - December 2024)
+langchain==0.3.12
+langchain-core==0.3.63
+langchain-openai==0.3.19
+langchain-chroma==0.2.4
+langchain-text-splitters==0.3.8
+chromadb==1.3.5
+openai==1.109.1
+
+# Web scraping
+beautifulsoup4==4.14.3
+requests
+lxml
+
+# UI and utilities
+gradio==6.1.0
+python-dotenv==1.2.1
+pydantic==2.12.4
