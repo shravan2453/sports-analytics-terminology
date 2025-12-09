@@ -1,4 +1,4 @@
-# 🏀 Setup Guide
+# Setup Guide
 
 Follow these step-by-step instructions to set up and run both components of this project:
 1. **NBA Finals Prediction Model** - Machine learning model to predict Finals appearances
